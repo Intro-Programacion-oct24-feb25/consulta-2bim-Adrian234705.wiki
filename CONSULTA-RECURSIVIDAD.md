@@ -52,8 +52,6 @@ def factorial(n):
   else:  # Caso recursivo
     return n * factorial(n - 1)
 
- Ejemplo de uso
+- Ejemplo de uso
 resultado = factorial(5)
 print(f"El factorial de 5 es: {resultado}")  # Imprime: El factorial de 5 es: 120
-
-
