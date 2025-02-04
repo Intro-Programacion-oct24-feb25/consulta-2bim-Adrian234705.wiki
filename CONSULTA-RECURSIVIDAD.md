@@ -16,6 +16,44 @@ La recursividad o recursión es un concepto que proviene de las matemáticas, y 
   https://virtual.cuautitlan.unam.mx/intar/?page_id=185 
 *  Recursividad. (s. f.). El Libro de Python. https://ellibrodepython.com/recursividad 
 * H, A. Q. (2024, 8 febrero). Explorando la Recursividad en Java con Ejemplos Prácticos. Medium. https://amsoft.medium.com/explorando-la-recursividad-en-java-con-ejemplos-pr%C3%A1cticos-b7d5f22302f2. 
- 
+ ### Nota: Buenas Noches Inge disculpara por los ejemplos que no los subi como repositorio lo que pasa esque mi laptop anda mal con el git bash y no se me actualiza lo que subo asi que le subi como notas de igual forma le dejo los ejemplos por aqui espero comprenda gracias
+### EJEMPLO JAVA 
+public class FactorialRecursivo {
+
+    public static int calcularFactorial(int n) {
+        // Caso base: si n es 0, el factorial es 1
+        if (n == 0) {
+            return 1;
+        } else {
+            // Caso recursivo: n! = n * (n-1)!
+            return n * calcularFactorial(n - 1);
+        }
+    }
+
+    public static void main(String[] args) {
+        int numero = 5;
+        int factorial = calcularFactorial(numero);
+        System.out.println("El factorial de " + numero + " es " + factorial);
+    }
+}
+### EJEMPLOPYTHON 
+def factorial(n):
+  """
+  Calcula el factorial de un número entero no negativo de forma recursiva.
+
+  Args:
+    n: El número entero no negativo.
+
+  Returns:
+    El factorial de n.
+  """
+  if n == 0:  # Caso base
+    return 1
+  else:  # Caso recursivo
+    return n * factorial(n - 1)
+
+# Ejemplo de uso
+resultado = factorial(5)
+print(f"El factorial de 5 es: {resultado}")  # Imprime: El factorial de 5 es: 120
 
 
